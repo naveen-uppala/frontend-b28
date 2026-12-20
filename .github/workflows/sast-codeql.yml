@@ -3,19 +3,19 @@ name: CodeQL Scan Analysis
 on:
   workflow_dispatch:
 
-permissions:
-  actions: read
-  contents: read
-  security-events: write
+# permissions:
+#   actions: read
+#   contents: read
+#   security-events: write
   
 jobs:
   SAST:
     name: CodeQL Scan
     runs-on: ubuntu-latest
-    # permissions:
-      # actions: read
-      # contents: read
-      # security-events: write   # required to upload results to the Security tab
+    permissions:
+      actions: read
+      contents: read
+      security-events: write   # required to upload results to the Security tab
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
