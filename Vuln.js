@@ -109,10 +109,10 @@ app.post("/api/load-config", (req, res) => {
 // A09:2021 - Security Logging and Monitoring Failures
 // Sensitive data (passwords) written to logs; failed logins not logged
 // ---------------------------------------------------------------
-// app.post("/api/login", (req, res) => {
-//   console.log("Login attempt:", req.body.username, req.body.password); // logs plaintext password
-//   res.send("OK");
-// });  // no logging/alerting on repeated failed login attempts
+app.post("/api/login", (req, res) => {
+  console.log("Login attempt:", req.body.username, req.body.password); // logs plaintext password
+  res.send("OK");
+});  // no logging/alerting on repeated failed login attempts
 
 
 // ---------------------------------------------------------------
